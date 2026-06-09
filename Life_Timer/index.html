@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Life Timer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="background">
+      <div id="initialText" class="container">
+        <h1>Kindly Enter your date of birth</h1>
+      </div>
+
+      <div id="afterDob" class="container">
+        <div class="center">
+          <h1>How Much Life Journey Covered, Till Now..!!</h1>
+          <div class="time-container">
+            <h2>
+              <div id="year">00</div>
+              Year
+            </h2>
+            <h2>
+              <div id="month">00</div>
+              Month
+            </h2>
+            <h2>
+              <div id="day">00</div>
+              Day
+            </h2>
+            <h2>
+              <div id="hour">00</div>
+              Hour
+            </h2>
+            <h2>
+              <div id="min">00</div>
+              Minute
+            </h2>
+            <h2>
+              <div id="sec">00</div>
+              Second
+            </h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="setting">
+        <div class="icon">
+          <i id="settingIcon" class="fa-solid fa-gear"></i>
+        </div>
+        <div id="settingContent" class="settings-content hide">
+          <input type="date" id="dobInput" />
+          <button id="dobButton">Add DOB</button>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

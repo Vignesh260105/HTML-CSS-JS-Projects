@@ -1,0 +1,73 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  /* color: black; */
+}
+html,
+body {
+  font-family: sans-serif;
+}
+
+.background {
+  height: 100vh;
+  width: 100%;
+  background-image: url("mountain.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.container {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  font-size: 2rem;
+  color: black;
+}
+.setting {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+.setting .icon {
+  font-size: 2rem;
+  color: #fff;
+}
+.settings-content {
+  display: flex;
+  gap: 1rem;
+}
+.settings-content input {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  border: none;
+}
+.settings-content button {
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  background-color: #00809d;
+  border: none;
+  border-radius: 0.5rem;
+  color: #fff;
+}
+
+.hide {
+  display: none;
+}
+.time-container {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-evenly;
+}
+.time-container h2 {
+  text-align: center;
+  font-size: 3rem;
+}
+.time-container div {
+  font-size: 4rem;
+  color: #fff;
+}
